@@ -1,0 +1,23 @@
+[project]
+name = "ml-zoomcamp"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Rishav Dhungel", email = "rishavdhungel1@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "jupyter>=1.1.1",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "scikit-learn>=1.10.0",
+    "seaborn>=0.13.2",
+]
+
+[project.scripts]
+ml-zoomcamp = "ml_zoomcamp:main"
+
+[build-system]
+requires = ["uv_build>=0.13.15,<0.14.0"]
+build-backend = "uv_build"
